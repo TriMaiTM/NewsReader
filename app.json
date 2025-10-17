@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "VnExpress Offline Reader",
+    "slug": "vnexpress-offline-reader",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0066CC",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "backgroundColor": "#0066CC"
+    },
+    "web": {
+      "backgroundColor": "#0066CC"
+    }
+  }
+}
